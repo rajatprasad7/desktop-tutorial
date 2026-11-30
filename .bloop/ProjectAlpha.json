@@ -1,0 +1,1455 @@
+{
+    "version": "1.4.0",
+    "project": {
+        "name": "ProjectAlpha",
+        "directory": "C:\\Users\\rajat\\Downloads\\CRM-portal-main\\CRM-portal-main",
+        "workspaceDir": "C:\\Users\\rajat\\Downloads\\CRM-portal-main\\CRM-portal-main",
+        "sources": [
+            "C:\\Users\\rajat\\Downloads\\CRM-portal-main\\CRM-portal-main\\src\\main\\java"
+        ],
+        "dependencies": [
+            
+        ],
+        "classpath": [
+            "C:\\Users\\rajat\\Downloads\\CRM-portal-main\\CRM-portal-main\\target\\classes",
+            "C:\\Users\\rajat\\.m2\\repository\\commons-io\\commons-io\\2.18.0\\commons-io-2.18.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi\\5.3.0\\poi-5.3.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\commons-codec\\commons-codec\\1.17.0\\commons-codec-1.17.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-collections4\\4.4\\commons-collections4-4.4.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-math3\\3.6.1\\commons-math3-3.6.1.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\zaxxer\\SparseBitSet\\1.3\\SparseBitSet-1.3.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\projectlombok\\lombok\\1.18.36\\lombok-1.18.36.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml\\5.3.0\\poi-ooxml-5.3.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml-lite\\5.3.0\\poi-ooxml-lite-5.3.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\xmlbeans\\xmlbeans\\5.2.1\\xmlbeans-5.2.1.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-compress\\1.26.2\\commons-compress-1.26.2.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-lang3\\3.14.0\\commons-lang3-3.14.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\github\\virtuald\\curvesapi\\1.08\\curvesapi-1.08.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-java\\4.39.0\\selenium-java-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-api\\4.39.0\\selenium-api-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\jspecify\\jspecify\\1.0.0\\jspecify-1.0.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chrome-driver\\4.39.0\\selenium-chrome-driver-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\auto\\service\\auto-service-annotations\\1.1.1\\auto-service-annotations-1.1.1.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chromium-driver\\4.39.0\\selenium-chromium-driver-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-json\\4.39.0\\selenium-json-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-manager\\4.39.0\\selenium-manager-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v141\\4.39.0\\selenium-devtools-v141-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v142\\4.39.0\\selenium-devtools-v142-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v143\\4.39.0\\selenium-devtools-v143-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-edge-driver\\4.39.0\\selenium-edge-driver-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-firefox-driver\\4.39.0\\selenium-firefox-driver-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-http\\4.39.0\\selenium-http-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-ie-driver\\4.39.0\\selenium-ie-driver-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-remote-driver\\4.39.0\\selenium-remote-driver-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\guava\\33.5.0-jre\\guava-33.5.0-jre.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\errorprone\\error_prone_annotations\\2.41.0\\error_prone_annotations-2.41.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\j2objc\\j2objc-annotations\\3.1\\j2objc-annotations-3.1.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-api\\1.56.0\\opentelemetry-api-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-context\\1.56.0\\opentelemetry-context-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-common\\1.56.0\\opentelemetry-common-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-exporter-logging\\1.56.0\\opentelemetry-exporter-logging-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-common\\1.56.0\\opentelemetry-sdk-common-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure-spi\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-trace\\1.56.0\\opentelemetry-sdk-trace-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk\\1.56.0\\opentelemetry-sdk-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-metrics\\1.56.0\\opentelemetry-sdk-metrics-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-logs\\1.56.0\\opentelemetry-sdk-logs-1.56.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\net\\bytebuddy\\byte-buddy\\1.18.2\\byte-buddy-1.18.2.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-os\\4.39.0\\selenium-os-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-safari-driver\\4.39.0\\selenium-safari-driver-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-support\\4.39.0\\selenium-support-4.39.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\aventstack\\extentreports\\5.1.2\\extentreports-5.1.2.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\io\\reactivex\\rxjava3\\rxjava\\3.1.6\\rxjava-3.1.6.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\reactivestreams\\reactive-streams\\1.0.4\\reactive-streams-1.0.4.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\freemarker\\freemarker\\2.3.32\\freemarker-2.3.32.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\code\\gson\\gson\\2.10.1\\gson-2.10.1.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-api\\2.23.1\\log4j-api-2.23.1.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-core\\2.23.1\\log4j-core-2.23.1.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\mysql\\mysql-connector-j\\8.4.0\\mysql-connector-j-8.4.0.jar",
+            "C:\\Users\\rajat\\.m2\\repository\\com\\google\\protobuf\\protobuf-java\\3.25.1\\protobuf-java-3.25.1.jar"
+        ],
+        "out": "C:\\Users\\rajat\\Downloads\\CRM-portal-main\\CRM-portal-main\\target",
+        "classesDir": "C:\\Users\\rajat\\Downloads\\CRM-portal-main\\CRM-portal-main\\target\\classes",
+        "resources": [
+            
+        ],
+        "java": {
+            "options": [
+                "-g",
+                "-encoding",
+                "UTF-8"
+            ]
+        },
+        "test": {
+            "frameworks": [
+                {
+                    "names": [
+                        "com.novocode.junit.JUnitFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalatest.tools.Framework",
+                        "org.scalatest.tools.ScalaTestFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalacheck.ScalaCheckFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.specs.runner.SpecsFramework",
+                        "org.specs2.runner.Specs2Framework",
+                        "org.specs2.runner.SpecsFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "utest.runner.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "munit.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "mill.testng.TestNGFramework"
+                    ]
+                }
+            ],
+            "options": {
+                "excludes": [
+                    
+                ],
+                "arguments": [
+                    {
+                        "args": [
+                            "-v",
+                            "-a"
+                        ],
+                        "framework": {
+                            "names": [
+                                "com.novocode.junit.JUnitFramework"
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "platform": {
+            "name": "jvm",
+            "config": {
+                "home": "C:\\Users\\rajat\\AppData\\Roaming\\Antigravity\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\21",
+                "options": [
+                    
+                ]
+            },
+            "mainClass": [
+                
+            ],
+            "classpath": [
+                "C:\\Users\\rajat\\Downloads\\CRM-portal-main\\CRM-portal-main\\target\\classes",
+                "C:\\Users\\rajat\\.m2\\repository\\commons-io\\commons-io\\2.18.0\\commons-io-2.18.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi\\5.3.0\\poi-5.3.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\commons-codec\\commons-codec\\1.17.0\\commons-codec-1.17.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-collections4\\4.4\\commons-collections4-4.4.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-math3\\3.6.1\\commons-math3-3.6.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\zaxxer\\SparseBitSet\\1.3\\SparseBitSet-1.3.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\projectlombok\\lombok\\1.18.36\\lombok-1.18.36.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml\\5.3.0\\poi-ooxml-5.3.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml-lite\\5.3.0\\poi-ooxml-lite-5.3.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\xmlbeans\\xmlbeans\\5.2.1\\xmlbeans-5.2.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-compress\\1.26.2\\commons-compress-1.26.2.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-lang3\\3.14.0\\commons-lang3-3.14.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\github\\virtuald\\curvesapi\\1.08\\curvesapi-1.08.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-java\\4.39.0\\selenium-java-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-api\\4.39.0\\selenium-api-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\jspecify\\jspecify\\1.0.0\\jspecify-1.0.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chrome-driver\\4.39.0\\selenium-chrome-driver-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\auto\\service\\auto-service-annotations\\1.1.1\\auto-service-annotations-1.1.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chromium-driver\\4.39.0\\selenium-chromium-driver-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-json\\4.39.0\\selenium-json-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-manager\\4.39.0\\selenium-manager-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v141\\4.39.0\\selenium-devtools-v141-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v142\\4.39.0\\selenium-devtools-v142-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v143\\4.39.0\\selenium-devtools-v143-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-edge-driver\\4.39.0\\selenium-edge-driver-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-firefox-driver\\4.39.0\\selenium-firefox-driver-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-http\\4.39.0\\selenium-http-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-ie-driver\\4.39.0\\selenium-ie-driver-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-remote-driver\\4.39.0\\selenium-remote-driver-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\guava\\33.5.0-jre\\guava-33.5.0-jre.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\errorprone\\error_prone_annotations\\2.41.0\\error_prone_annotations-2.41.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\j2objc\\j2objc-annotations\\3.1\\j2objc-annotations-3.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-api\\1.56.0\\opentelemetry-api-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-context\\1.56.0\\opentelemetry-context-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-common\\1.56.0\\opentelemetry-common-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-exporter-logging\\1.56.0\\opentelemetry-exporter-logging-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-common\\1.56.0\\opentelemetry-sdk-common-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure-spi\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-trace\\1.56.0\\opentelemetry-sdk-trace-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk\\1.56.0\\opentelemetry-sdk-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-metrics\\1.56.0\\opentelemetry-sdk-metrics-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-logs\\1.56.0\\opentelemetry-sdk-logs-1.56.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\net\\bytebuddy\\byte-buddy\\1.18.2\\byte-buddy-1.18.2.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-os\\4.39.0\\selenium-os-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-safari-driver\\4.39.0\\selenium-safari-driver-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-support\\4.39.0\\selenium-support-4.39.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\aventstack\\extentreports\\5.1.2\\extentreports-5.1.2.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\io\\reactivex\\rxjava3\\rxjava\\3.1.6\\rxjava-3.1.6.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\reactivestreams\\reactive-streams\\1.0.4\\reactive-streams-1.0.4.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\freemarker\\freemarker\\2.3.32\\freemarker-2.3.32.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\code\\gson\\gson\\2.10.1\\gson-2.10.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-api\\2.23.1\\log4j-api-2.23.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-core\\2.23.1\\log4j-core-2.23.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\mysql\\mysql-connector-j\\8.4.0\\mysql-connector-j-8.4.0.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\com\\google\\protobuf\\protobuf-java\\3.25.1\\protobuf-java-3.25.1.jar",
+                "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-exec\\1.6.0\\commons-exec-1.6.0.jar"
+            ]
+        },
+        "resolution": {
+            "modules": [
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-support",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-support",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-support\\4.39.0\\selenium-support-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-support",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-support\\4.39.0\\selenium-support-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-logging",
+                    "name": "commons-logging",
+                    "version": "1.2",
+                    "artifacts": [
+                        {
+                            "name": "commons-logging",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\commons-logging\\commons-logging\\1.2\\commons-logging-1.2.jar"
+                        },
+                        {
+                            "name": "commons-logging",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\commons-logging\\commons-logging\\1.2\\commons-logging-1.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-codec",
+                    "name": "commons-codec",
+                    "version": "1.17.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-codec",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\commons-codec\\commons-codec\\1.17.0\\commons-codec-1.17.0.jar"
+                        },
+                        {
+                            "name": "commons-codec",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\commons-codec\\commons-codec\\1.17.0\\commons-codec-1.17.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.protobuf",
+                    "name": "protobuf-java",
+                    "version": "3.25.1",
+                    "artifacts": [
+                        {
+                            "name": "protobuf-java",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\protobuf\\protobuf-java\\3.25.1\\protobuf-java-3.25.1.jar"
+                        },
+                        {
+                            "name": "protobuf-java",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\protobuf\\protobuf-java\\3.25.1\\protobuf-java-3.25.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-compress",
+                    "version": "1.26.2",
+                    "artifacts": [
+                        {
+                            "name": "commons-compress",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-compress\\1.26.2\\commons-compress-1.26.2.jar"
+                        },
+                        {
+                            "name": "commons-compress",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-compress\\1.26.2\\commons-compress-1.26.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-firefox-driver",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-firefox-driver",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-firefox-driver\\4.39.0\\selenium-firefox-driver-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-firefox-driver",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-firefox-driver\\4.39.0\\selenium-firefox-driver-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-api",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-api",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-api\\4.39.0\\selenium-api-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-api\\4.39.0\\selenium-api-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-common",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-common",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-common\\1.56.0\\opentelemetry-common-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-common\\1.56.0\\opentelemetry-common-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-sdk-common",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-sdk-common",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-common\\1.56.0\\opentelemetry-sdk-common-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-sdk-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-common\\1.56.0\\opentelemetry-sdk-common-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-remote-driver",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-remote-driver",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-remote-driver\\4.39.0\\selenium-remote-driver-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-remote-driver",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-remote-driver\\4.39.0\\selenium-remote-driver-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.beust",
+                    "name": "jcommander",
+                    "version": "1.82",
+                    "artifacts": [
+                        {
+                            "name": "jcommander",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\beust\\jcommander\\1.82\\jcommander-1.82.jar"
+                        },
+                        {
+                            "name": "jcommander",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\beust\\jcommander\\1.82\\jcommander-1.82-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-ie-driver",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-ie-driver",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-ie-driver\\4.39.0\\selenium-ie-driver-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-ie-driver",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-ie-driver\\4.39.0\\selenium-ie-driver-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.poi",
+                    "name": "poi",
+                    "version": "5.3.0",
+                    "artifacts": [
+                        {
+                            "name": "poi",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi\\5.3.0\\poi-5.3.0.jar"
+                        },
+                        {
+                            "name": "poi",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi\\5.3.0\\poi-5.3.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-devtools-v142",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-devtools-v142",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v142\\4.39.0\\selenium-devtools-v142-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-devtools-v142",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v142\\4.39.0\\selenium-devtools-v142-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.auto.service",
+                    "name": "auto-service-annotations",
+                    "version": "1.1.1",
+                    "artifacts": [
+                        {
+                            "name": "auto-service-annotations",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\auto\\service\\auto-service-annotations\\1.1.1\\auto-service-annotations-1.1.1.jar"
+                        },
+                        {
+                            "name": "auto-service-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\auto\\service\\auto-service-annotations\\1.1.1\\auto-service-annotations-1.1.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.reactivex.rxjava3",
+                    "name": "rxjava",
+                    "version": "3.1.6",
+                    "artifacts": [
+                        {
+                            "name": "rxjava",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\reactivex\\rxjava3\\rxjava\\3.1.6\\rxjava-3.1.6.jar"
+                        },
+                        {
+                            "name": "rxjava",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\reactivex\\rxjava3\\rxjava\\3.1.6\\rxjava-3.1.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-collections4",
+                    "version": "4.4",
+                    "artifacts": [
+                        {
+                            "name": "commons-collections4",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-collections4\\4.4\\commons-collections4-4.4.jar"
+                        },
+                        {
+                            "name": "commons-collections4",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-collections4\\4.4\\commons-collections4-4.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents",
+                    "name": "httpmime",
+                    "version": "4.5.13",
+                    "artifacts": [
+                        {
+                            "name": "httpmime",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\httpcomponents\\httpmime\\4.5.13\\httpmime-4.5.13.jar"
+                        },
+                        {
+                            "name": "httpmime",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\httpcomponents\\httpmime\\4.5.13\\httpmime-4.5.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-json",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-json",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-json\\4.39.0\\selenium-json-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-json",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-json\\4.39.0\\selenium-json-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.j2objc",
+                    "name": "j2objc-annotations",
+                    "version": "3.1",
+                    "artifacts": [
+                        {
+                            "name": "j2objc-annotations",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\j2objc\\j2objc-annotations\\3.1\\j2objc-annotations-3.1.jar"
+                        },
+                        {
+                            "name": "j2objc-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\j2objc\\j2objc-annotations\\3.1\\j2objc-annotations-3.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.slf4j",
+                    "name": "slf4j-api",
+                    "version": "1.7.36",
+                    "artifacts": [
+                        {
+                            "name": "slf4j-api",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\slf4j\\slf4j-api\\1.7.36\\slf4j-api-1.7.36.jar"
+                        },
+                        {
+                            "name": "slf4j-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\slf4j\\slf4j-api\\1.7.36\\slf4j-api-1.7.36-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.reactivestreams",
+                    "name": "reactive-streams",
+                    "version": "1.0.4",
+                    "artifacts": [
+                        {
+                            "name": "reactive-streams",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\reactivestreams\\reactive-streams\\1.0.4\\reactive-streams-1.0.4.jar"
+                        },
+                        {
+                            "name": "reactive-streams",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\reactivestreams\\reactive-streams\\1.0.4\\reactive-streams-1.0.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents",
+                    "name": "httpclient",
+                    "version": "4.5.13",
+                    "artifacts": [
+                        {
+                            "name": "httpclient",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\httpcomponents\\httpclient\\4.5.13\\httpclient-4.5.13.jar"
+                        },
+                        {
+                            "name": "httpclient",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\httpcomponents\\httpclient\\4.5.13\\httpclient-4.5.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.rest-assured",
+                    "name": "json-path",
+                    "version": "5.5.0",
+                    "artifacts": [
+                        {
+                            "name": "json-path",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\json-path\\5.5.0\\json-path-5.5.0.jar"
+                        },
+                        {
+                            "name": "json-path",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\json-path\\5.5.0\\json-path-5.5.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-sdk-logs",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-sdk-logs",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-logs\\1.56.0\\opentelemetry-sdk-logs-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-sdk-logs",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-logs\\1.56.0\\opentelemetry-sdk-logs-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-exporter-logging",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-exporter-logging",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-exporter-logging\\1.56.0\\opentelemetry-exporter-logging-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-exporter-logging",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-exporter-logging\\1.56.0\\opentelemetry-exporter-logging-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "guava",
+                    "version": "33.5.0-jre",
+                    "artifacts": [
+                        {
+                            "name": "guava",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\guava\\33.5.0-jre\\guava-33.5.0-jre.jar"
+                        },
+                        {
+                            "name": "guava",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\guava\\33.5.0-jre\\guava-33.5.0-jre-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-api",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-api",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-api\\1.56.0\\opentelemetry-api-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-api\\1.56.0\\opentelemetry-api-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-context",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-context",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-context\\1.56.0\\opentelemetry-context-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-context",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-context\\1.56.0\\opentelemetry-context-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.ccil.cowan.tagsoup",
+                    "name": "tagsoup",
+                    "version": "1.2.1",
+                    "artifacts": [
+                        {
+                            "name": "tagsoup",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\ccil\\cowan\\tagsoup\\tagsoup\\1.2.1\\tagsoup-1.2.1.jar"
+                        },
+                        {
+                            "name": "tagsoup",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\ccil\\cowan\\tagsoup\\tagsoup\\1.2.1\\tagsoup-1.2.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-chromium-driver",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-chromium-driver",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chromium-driver\\4.39.0\\selenium-chromium-driver-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-chromium-driver",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chromium-driver\\4.39.0\\selenium-chromium-driver-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.xmlbeans",
+                    "name": "xmlbeans",
+                    "version": "5.2.1",
+                    "artifacts": [
+                        {
+                            "name": "xmlbeans",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\xmlbeans\\xmlbeans\\5.2.1\\xmlbeans-5.2.1.jar"
+                        },
+                        {
+                            "name": "xmlbeans",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\xmlbeans\\xmlbeans\\5.2.1\\xmlbeans-5.2.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "net.bytebuddy",
+                    "name": "byte-buddy",
+                    "version": "1.18.2",
+                    "artifacts": [
+                        {
+                            "name": "byte-buddy",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\net\\bytebuddy\\byte-buddy\\1.18.2\\byte-buddy-1.18.2.jar"
+                        },
+                        {
+                            "name": "byte-buddy",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\net\\bytebuddy\\byte-buddy\\1.18.2\\byte-buddy-1.18.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-lang3",
+                    "version": "3.14.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-lang3",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-lang3\\3.14.0\\commons-lang3-3.14.0.jar"
+                        },
+                        {
+                            "name": "commons-lang3",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-lang3\\3.14.0\\commons-lang3-3.14.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.poi",
+                    "name": "poi-ooxml-lite",
+                    "version": "5.3.0",
+                    "artifacts": [
+                        {
+                            "name": "poi-ooxml-lite",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml-lite\\5.3.0\\poi-ooxml-lite-5.3.0.jar"
+                        },
+                        {
+                            "name": "poi-ooxml-lite",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml-lite\\5.3.0\\poi-ooxml-lite-5.3.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.webjars",
+                    "name": "jquery",
+                    "version": "3.7.1",
+                    "artifacts": [
+                        {
+                            "name": "jquery",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\webjars\\jquery\\3.7.1\\jquery-3.7.1.jar"
+                        },
+                        {
+                            "name": "jquery",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\webjars\\jquery\\3.7.1\\jquery-3.7.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.hamcrest",
+                    "name": "hamcrest",
+                    "version": "2.2",
+                    "artifacts": [
+                        {
+                            "name": "hamcrest",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\hamcrest\\hamcrest\\2.2\\hamcrest-2.2.jar"
+                        },
+                        {
+                            "name": "hamcrest",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\hamcrest\\hamcrest\\2.2\\hamcrest-2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.rest-assured",
+                    "name": "xml-path",
+                    "version": "5.5.0",
+                    "artifacts": [
+                        {
+                            "name": "xml-path",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\xml-path\\5.5.0\\xml-path-5.5.0.jar"
+                        },
+                        {
+                            "name": "xml-path",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\xml-path\\5.5.0\\xml-path-5.5.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-sdk-extension-autoconfigure-spi",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-sdk-extension-autoconfigure-spi",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure-spi\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-sdk-extension-autoconfigure-spi",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure-spi\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-sdk",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-sdk",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk\\1.56.0\\opentelemetry-sdk-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-sdk",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk\\1.56.0\\opentelemetry-sdk-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.testng",
+                    "name": "testng",
+                    "version": "7.10.0",
+                    "artifacts": [
+                        {
+                            "name": "testng",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\testng\\testng\\7.10.0\\testng-7.10.0.jar"
+                        },
+                        {
+                            "name": "testng",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\testng\\testng\\7.10.0\\testng-7.10.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.groovy",
+                    "name": "groovy-json",
+                    "version": "4.0.22",
+                    "artifacts": [
+                        {
+                            "name": "groovy-json",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\groovy\\groovy-json\\4.0.22\\groovy-json-4.0.22.jar"
+                        },
+                        {
+                            "name": "groovy-json",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\groovy\\groovy-json\\4.0.22\\groovy-json-4.0.22-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-manager",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-manager",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-manager\\4.39.0\\selenium-manager-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-manager",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-manager\\4.39.0\\selenium-manager-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.poi",
+                    "name": "poi-ooxml",
+                    "version": "5.3.0",
+                    "artifacts": [
+                        {
+                            "name": "poi-ooxml",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml\\5.3.0\\poi-ooxml-5.3.0.jar"
+                        },
+                        {
+                            "name": "poi-ooxml",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\poi\\poi-ooxml\\5.3.0\\poi-ooxml-5.3.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-safari-driver",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-safari-driver",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-safari-driver\\4.39.0\\selenium-safari-driver-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-safari-driver",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-safari-driver\\4.39.0\\selenium-safari-driver-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.code.gson",
+                    "name": "gson",
+                    "version": "2.10.1",
+                    "artifacts": [
+                        {
+                            "name": "gson",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\code\\gson\\gson\\2.10.1\\gson-2.10.1.jar"
+                        },
+                        {
+                            "name": "gson",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\code\\gson\\gson\\2.10.1\\gson-2.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.zaxxer",
+                    "name": "SparseBitSet",
+                    "version": "1.3",
+                    "artifacts": [
+                        {
+                            "name": "SparseBitSet",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\zaxxer\\SparseBitSet\\1.3\\SparseBitSet-1.3.jar"
+                        },
+                        {
+                            "name": "SparseBitSet",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\zaxxer\\SparseBitSet\\1.3\\SparseBitSet-1.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-devtools-v143",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-devtools-v143",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v143\\4.39.0\\selenium-devtools-v143-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-devtools-v143",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v143\\4.39.0\\selenium-devtools-v143-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.groovy",
+                    "name": "groovy",
+                    "version": "4.0.22",
+                    "artifacts": [
+                        {
+                            "name": "groovy",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\groovy\\groovy\\4.0.22\\groovy-4.0.22.jar"
+                        },
+                        {
+                            "name": "groovy",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\groovy\\groovy\\4.0.22\\groovy-4.0.22-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.logging.log4j",
+                    "name": "log4j-api",
+                    "version": "2.23.1",
+                    "artifacts": [
+                        {
+                            "name": "log4j-api",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-api\\2.23.1\\log4j-api-2.23.1.jar"
+                        },
+                        {
+                            "name": "log4j-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-api\\2.23.1\\log4j-api-2.23.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-chrome-driver",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-chrome-driver",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chrome-driver\\4.39.0\\selenium-chrome-driver-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-chrome-driver",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-chrome-driver\\4.39.0\\selenium-chrome-driver-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-edge-driver",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-edge-driver",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-edge-driver\\4.39.0\\selenium-edge-driver-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-edge-driver",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-edge-driver\\4.39.0\\selenium-edge-driver-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.projectlombok",
+                    "name": "lombok",
+                    "version": "1.18.36",
+                    "artifacts": [
+                        {
+                            "name": "lombok",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\projectlombok\\lombok\\1.18.36\\lombok-1.18.36.jar"
+                        },
+                        {
+                            "name": "lombok",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\projectlombok\\lombok\\1.18.36\\lombok-1.18.36-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-http",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-http",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-http\\4.39.0\\selenium-http-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-http",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-http\\4.39.0\\selenium-http-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.github.virtuald",
+                    "name": "curvesapi",
+                    "version": "1.08",
+                    "artifacts": [
+                        {
+                            "name": "curvesapi",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\github\\virtuald\\curvesapi\\1.08\\curvesapi-1.08.jar"
+                        },
+                        {
+                            "name": "curvesapi",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\github\\virtuald\\curvesapi\\1.08\\curvesapi-1.08-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.groovy",
+                    "name": "groovy-xml",
+                    "version": "4.0.22",
+                    "artifacts": [
+                        {
+                            "name": "groovy-xml",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\groovy\\groovy-xml\\4.0.22\\groovy-xml-4.0.22.jar"
+                        },
+                        {
+                            "name": "groovy-xml",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\groovy\\groovy-xml\\4.0.22\\groovy-xml-4.0.22-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-exec",
+                    "version": "1.6.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-exec",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-exec\\1.6.0\\commons-exec-1.6.0.jar"
+                        },
+                        {
+                            "name": "commons-exec",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-exec\\1.6.0\\commons-exec-1.6.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-devtools-v141",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-devtools-v141",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v141\\4.39.0\\selenium-devtools-v141-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-devtools-v141",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-devtools-v141\\4.39.0\\selenium-devtools-v141-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-math3",
+                    "version": "3.6.1",
+                    "artifacts": [
+                        {
+                            "name": "commons-math3",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-math3\\3.6.1\\commons-math3-3.6.1.jar"
+                        },
+                        {
+                            "name": "commons-math3",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\commons\\commons-math3\\3.6.1\\commons-math3-3.6.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.errorprone",
+                    "name": "error_prone_annotations",
+                    "version": "2.41.0",
+                    "artifacts": [
+                        {
+                            "name": "error_prone_annotations",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\errorprone\\error_prone_annotations\\2.41.0\\error_prone_annotations-2.41.0.jar"
+                        },
+                        {
+                            "name": "error_prone_annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\errorprone\\error_prone_annotations\\2.41.0\\error_prone_annotations-2.41.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.mysql",
+                    "name": "mysql-connector-j",
+                    "version": "8.4.0",
+                    "artifacts": [
+                        {
+                            "name": "mysql-connector-j",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\mysql\\mysql-connector-j\\8.4.0\\mysql-connector-j-8.4.0.jar"
+                        },
+                        {
+                            "name": "mysql-connector-j",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\mysql\\mysql-connector-j\\8.4.0\\mysql-connector-j-8.4.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-java",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-java",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-java\\4.39.0\\selenium-java-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-java",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-java\\4.39.0\\selenium-java-4.39.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.jspecify",
+                    "name": "jspecify",
+                    "version": "1.0.0",
+                    "artifacts": [
+                        {
+                            "name": "jspecify",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\jspecify\\jspecify\\1.0.0\\jspecify-1.0.0.jar"
+                        },
+                        {
+                            "name": "jspecify",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\jspecify\\jspecify\\1.0.0\\jspecify-1.0.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "junit",
+                    "name": "junit",
+                    "version": "3.8.1",
+                    "artifacts": [
+                        {
+                            "name": "junit",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\junit\\junit\\3.8.1\\junit-3.8.1.jar"
+                        },
+                        {
+                            "name": "junit",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\junit\\junit\\3.8.1\\junit-3.8.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.rest-assured",
+                    "name": "rest-assured",
+                    "version": "5.5.0",
+                    "artifacts": [
+                        {
+                            "name": "rest-assured",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\rest-assured\\5.5.0\\rest-assured-5.5.0.jar"
+                        },
+                        {
+                            "name": "rest-assured",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\rest-assured\\5.5.0\\rest-assured-5.5.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.rest-assured",
+                    "name": "rest-assured-common",
+                    "version": "5.5.0",
+                    "artifacts": [
+                        {
+                            "name": "rest-assured-common",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\rest-assured-common\\5.5.0\\rest-assured-common-5.5.0.jar"
+                        },
+                        {
+                            "name": "rest-assured-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\rest-assured\\rest-assured-common\\5.5.0\\rest-assured-common-5.5.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-sdk-trace",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-sdk-trace",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-trace\\1.56.0\\opentelemetry-sdk-trace-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-sdk-trace",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-trace\\1.56.0\\opentelemetry-sdk-trace-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-io",
+                    "name": "commons-io",
+                    "version": "2.18.0",
+                    "artifacts": [
+                        {
+                            "name": "commons-io",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\commons-io\\commons-io\\2.18.0\\commons-io-2.18.0.jar"
+                        },
+                        {
+                            "name": "commons-io",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\commons-io\\commons-io\\2.18.0\\commons-io-2.18.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "listenablefuture",
+                    "version": "9999.0-empty-to-avoid-conflict-with-guava",
+                    "artifacts": [
+                        {
+                            "name": "listenablefuture",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "failureaccess",
+                    "version": "1.0.3",
+                    "artifacts": [
+                        {
+                            "name": "failureaccess",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3.jar"
+                        },
+                        {
+                            "name": "failureaccess",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\google\\guava\\failureaccess\\1.0.3\\failureaccess-1.0.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.aventstack",
+                    "name": "extentreports",
+                    "version": "5.1.2",
+                    "artifacts": [
+                        {
+                            "name": "extentreports",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\aventstack\\extentreports\\5.1.2\\extentreports-5.1.2.jar"
+                        },
+                        {
+                            "name": "extentreports",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\com\\aventstack\\extentreports\\5.1.2\\extentreports-5.1.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.logging.log4j",
+                    "name": "log4j-core",
+                    "version": "2.23.1",
+                    "artifacts": [
+                        {
+                            "name": "log4j-core",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-core\\2.23.1\\log4j-core-2.23.1.jar"
+                        },
+                        {
+                            "name": "log4j-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\logging\\log4j\\log4j-core\\2.23.1\\log4j-core-2.23.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents",
+                    "name": "httpcore",
+                    "version": "4.4.13",
+                    "artifacts": [
+                        {
+                            "name": "httpcore",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\httpcomponents\\httpcore\\4.4.13\\httpcore-4.4.13.jar"
+                        },
+                        {
+                            "name": "httpcore",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\apache\\httpcomponents\\httpcore\\4.4.13\\httpcore-4.4.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-sdk-metrics",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-sdk-metrics",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-metrics\\1.56.0\\opentelemetry-sdk-metrics-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-sdk-metrics",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-metrics\\1.56.0\\opentelemetry-sdk-metrics-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.opentelemetry",
+                    "name": "opentelemetry-sdk-extension-autoconfigure",
+                    "version": "1.56.0",
+                    "artifacts": [
+                        {
+                            "name": "opentelemetry-sdk-extension-autoconfigure",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar"
+                        },
+                        {
+                            "name": "opentelemetry-sdk-extension-autoconfigure",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\io\\opentelemetry\\opentelemetry-sdk-extension-autoconfigure\\1.56.0\\opentelemetry-sdk-extension-autoconfigure-1.56.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.freemarker",
+                    "name": "freemarker",
+                    "version": "2.3.32",
+                    "artifacts": [
+                        {
+                            "name": "freemarker",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\freemarker\\freemarker\\2.3.32\\freemarker-2.3.32.jar"
+                        },
+                        {
+                            "name": "freemarker",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\freemarker\\freemarker\\2.3.32\\freemarker-2.3.32-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.seleniumhq.selenium",
+                    "name": "selenium-os",
+                    "version": "4.39.0",
+                    "artifacts": [
+                        {
+                            "name": "selenium-os",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-os\\4.39.0\\selenium-os-4.39.0.jar"
+                        },
+                        {
+                            "name": "selenium-os",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\rajat\\.m2\\repository\\org\\seleniumhq\\selenium\\selenium-os\\4.39.0\\selenium-os-4.39.0-sources.jar"
+                        }
+                    ]
+                }
+            ]
+        },
+        "tags": [
+            "library"
+        ]
+    }
+}

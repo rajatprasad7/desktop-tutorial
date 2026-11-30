@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-28T21:49:58 IST" name="Suite" finished-at="2026-11-28T21:52:00 IST" duration-ms="121470">
+    <groups>
+    </groups>
+    <test started-at="2026-11-28T21:49:58 IST" name="Test" finished-at="2026-11-28T21:52:00 IST" duration-ms="121470">
+      <class name="Testcase.SecurityTest">
+        <test-method signature="verifyHttpsAndRedirect()[pri:1, instance:Testcase.SecurityTest@37afeb11]" started-at="2026-11-28T21:50:26 IST" name="verifyHttpsAndRedirect" finished-at="2026-11-28T21:50:32 IST" duration-ms="6242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHttpsAndRedirect -->
+        <test-method signature="verifySecurityHeaders()[pri:2, instance:Testcase.SecurityTest@37afeb11]" started-at="2026-11-28T21:50:32 IST" name="verifySecurityHeaders" finished-at="2026-11-28T21:50:35 IST" duration-ms="2194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySecurityHeaders -->
+        <test-method signature="verifyBrowserHttpsAndSafeForms()[pri:3, instance:Testcase.SecurityTest@37afeb11]" started-at="2026-11-28T21:50:35 IST" name="verifyBrowserHttpsAndSafeForms" finished-at="2026-11-28T21:50:56 IST" duration-ms="21686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBrowserHttpsAndSafeForms -->
+        <test-method signature="verifyCookieSecurityFlags()[pri:4, instance:Testcase.SecurityTest@37afeb11]" started-at="2026-11-28T21:50:56 IST" name="verifyCookieSecurityFlags" finished-at="2026-11-28T21:51:00 IST" duration-ms="3380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCookieSecurityFlags -->
+        <test-method signature="verifyNoMixedContentResources()[pri:5, instance:Testcase.SecurityTest@37afeb11]" started-at="2026-11-28T21:51:00 IST" name="verifyNoMixedContentResources" finished-at="2026-11-28T21:51:24 IST" duration-ms="24196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNoMixedContentResources -->
+      </class> <!-- Testcase.SecurityTest -->
+      <class name="Testcase.MenuTest">
+        <test-method is-config="true" signature="browser()[pri:0, instance:Testcase.MenuTest@5b239d7d]" started-at="2026-11-28T21:49:59 IST" name="browser" finished-at="2026-11-28T21:50:08 IST" duration-ms="9117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browser -->
+        <test-method signature="test()[pri:0, instance:Testcase.MenuTest@5b239d7d]" started-at="2026-11-28T21:50:09 IST" name="test" finished-at="2026-11-28T21:50:26 IST" duration-ms="17363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Testcase.MenuTest@5b239d7d]" started-at="2026-11-28T21:51:25 IST" name="tearDown" finished-at="2026-11-28T21:52:00 IST" duration-ms="35036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Testcase.MenuTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

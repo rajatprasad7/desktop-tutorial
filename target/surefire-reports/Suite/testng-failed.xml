@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="Utilis.Extent"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)" verbose="0">
+    <classes>
+      <class name="Testcase.MenuTest">
+        <methods>
+          <include name="browser"/>
+          <include name="tearDown"/>
+          <include name="test"/>
+        </methods>
+      </class> <!-- Testcase.MenuTest -->
+      <class name="Testcase.SecurityTest">
+        <methods>
+          <include name="browser"/>
+          <include name="verifyCookieSecurityFlags"/>
+          <include name="verifyBrowserHttpsAndSafeForms"/>
+          <include name="tearDown"/>
+          <include name="verifyNoMixedContentResources"/>
+          <include name="verifyHttpsAndRedirect"/>
+          <include name="verifySecurityHeaders"/>
+        </methods>
+      </class> <!-- Testcase.SecurityTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
