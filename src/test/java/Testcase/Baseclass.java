@@ -3,6 +3,7 @@ package Testcase;
 import java.io.File;
 import java.io.IOException;
 import java.time.Duration;
+import org.openqa.selenium.edge.EdgeOptions;
 
 import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.OutputType;
@@ -30,10 +31,11 @@ public class Baseclass {
 			driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 			break;
 		case "edge":
-			driver=new EdgeDriver();
-			driver.manage().window().maximize();
-			driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-			break;
+		EdgeOptions options = new EdgeOptions();
+options.addArguments("--headless=new");
+options.addArguments("--disable-gpu");
+options.addArguments("--no-sandbox");
+driver = new EdgeDriver(options);
 		case "firefox":
 			driver=new FirefoxDriver();
 			driver.manage().window().maximize();
